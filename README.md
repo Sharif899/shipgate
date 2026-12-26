@@ -6,7 +6,7 @@ Submitted: https://devpost.com/software/shipgate-2t9dpi
 
 Demo: https://youtu.be/NJDvOeCxF_8
 
-Tests: 40 passed.
+Tests: 41 passed.
 
 ShipGate checks whether Jira work is ready to start or ship. It reads the
 issue, its comments, linked issues, remote links and linked Confluence pages,
